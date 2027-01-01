@@ -17,3 +17,8 @@
 ## Not checked
 
 - A real phone, a real savings group, and printing on paper
+
+## Live demo
+
+- Published at https://liljuice734-hue.github.io/isla-village-bank/. GitHub runs the tests before each publication
+- Fixed before that: the offline part removed the saved copies of other demos on the same web address. Now it removes only its own older copies

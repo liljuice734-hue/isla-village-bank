@@ -22,6 +22,10 @@ What it is careful about:
 
 ## Try it
 
+Open the live demo: https://liljuice734-hue.github.io/isla-village-bank/
+
+To run it on your own computer:
+
 Needs Node.js 22 or newer. Nothing has to be installed.
 
 ```
