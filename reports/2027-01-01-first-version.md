@@ -1,6 +1,6 @@
 # Isla Village Bank: first version
 
-1 January 2027. On this computer only.
+1 January 2027. Published on GitHub the same day.
 
 ## Checked
 
