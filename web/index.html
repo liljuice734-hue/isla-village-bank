@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Savings, loans and the share-out of a village banking group. Works without internet.">
+  <title>Isla Village Bank</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><img src="icon.svg" alt="" width="34" height="34"><b id="name">Isla Village Bank</b><nav aria-label="Pages" hidden><a href="#meeting">Meeting</a><a href="#members">Members</a><a href="#loans">Loans</a><a href="#share">Share out</a><a href="#group">Group</a></nav></header>
+  <p id="example" hidden>This is an invented group. Changes are not kept. <button id="leave" type="button">Start my own group</button></p>
+  <p id="message" role="status"></p>
+  <main id="main" tabindex="-1"></main>
+  <footer>Everything stays in this browser. Nothing is sent anywhere. It writes down money, and moves none.</footer>
+  <noscript>This page needs JavaScript.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
